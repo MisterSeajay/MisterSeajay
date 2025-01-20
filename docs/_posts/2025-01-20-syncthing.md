@@ -4,12 +4,12 @@ title: "DevOps: Deploying Syncthing"
 categories:
   - DevOps
 tags:
-  - DevOps
-  - microk8s
-  - Kubernetes
-  - snap
   - containers
+  - DevOps
   - Docker
+  - Kubernetes
+  - Microk8s
+  - snaps
   - Syncthing
 ---
 

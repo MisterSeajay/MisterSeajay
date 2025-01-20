@@ -4,12 +4,12 @@ title: "DevOps: Configuring microk8s"
 categories:
   - DevOps
 tags:
-  - DevOps
-  - microk8s
-  - Kubernetes
-  - snap
   - containers
+  - DevOps
   - Docker
+  - Kubernetes
+  - Microk8s
+  - snaps
 ---
 
 I'm using an Ubuntu 22.04 server to play around with Kubernetes. Since Ubuntu

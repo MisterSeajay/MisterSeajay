@@ -3,7 +3,7 @@ layout: post
 title: "VSCode: Using LMStudio for code completion"
 categories:
   - VSCode
-  - GenerativeAI
+  - Generative AI
 tags:
   - AI
   - LMStudio

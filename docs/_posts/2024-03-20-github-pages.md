@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "GitHub: Full minima functionality enabled"
-categories:
-  - GitHub
+category: GitHub Pages
 tags:
   - GitHub Pages
   - Jekyll

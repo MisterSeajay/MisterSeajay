@@ -2,11 +2,13 @@
 layout: post
 title: "LMStudio: Running LLMs on my local network"
 categories:
-  - GenerativeAI
+  - Generative AI
 tags:
-  - AI
+  - Generative AI
+  - LLMs
   - LMStudio
-  - LLM
+  - Ollama
+  - vLLM
 ---
 
 While I have been happy using ChatGPT for generative AI tasks, especially as a

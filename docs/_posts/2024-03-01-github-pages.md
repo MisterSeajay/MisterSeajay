@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "GitHub: Getting started with GitHub Pages"
-categories:
-  - GitHub
+category: GitHub Pages
 tags:
   - GitHub Pages
   - Jekyll
