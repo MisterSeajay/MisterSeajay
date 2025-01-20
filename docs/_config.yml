@@ -1,13 +1,24 @@
 title: dev.joynt.co.uk
+author:
+  name: "Charlie Joynt"
+url: "https://dev.joynt.co.uk"
+baseurl: ""
+
+# The `>` after `description:` means to ignore line-breaks until next key.
+# If you want to omit the line-break after the end of text, use `>-` instead.
 description: >
   A showcase of personal projects using Python and PowerShell, AI applications
   including ChatGPT GPTs and various blog posts containing notes and reminders
   about technical matters.
 
-url: "https://dev.joynt.co.uk"
-baseurl: ""
-author:
-  name: "Charlie Joynt"
+###############################################################################
+# Build settings
+
+# Jan 2025: GH Pages uses Minima 2.5.1 (https://pages.github.com/versions/).
+# If you want to use the latest Minima version on GitHub Pages, use the
+# following "remote_theme" setting and comment out "theme: minima".
+#theme: minima
+remote_theme: jekyll/minima
 
 plugins:
   - jekyll-feed
@@ -15,20 +26,9 @@ plugins:
   - jekyll-archives
   - jekyll-sitemap
 
-# THEME
-# Jan 2025: GH Pages uses Minima 2.5.1 (https://pages.github.com/versions/).
-# If you want to use the latest Minima version on GitHub Pages, use the
-# following "remote_theme" setting and comment out "theme: minima".
-#theme: minima
-remote_theme: jekyll/minima
-
+# _includes, _layouts, _posts & assets are included by default?
 include:
   - _pages
-
-header_pages:
-  - _pages/blog.md
-  - _pages/categories.md
-  - _pages/tags.md
 
 jekyll-archives:
   enabled:
@@ -38,6 +38,14 @@ jekyll-archives:
   permalinks:
     category: '/categories/:name/'
     tag: '/tags/:name/'
+
+###############################################################################
+# Theme settings
+
+header_pages:
+  - _pages/blog.md
+  - _pages/categories.md
+  - _pages/tags.md
 
 show_excerpts: true
 
