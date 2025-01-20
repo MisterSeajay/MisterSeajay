@@ -27,6 +27,7 @@ plugins:
 
 # _includes, _layouts, _posts & assets are included by default?
 include:
+  - _archives
   - _pages
 
 ###############################################################################
