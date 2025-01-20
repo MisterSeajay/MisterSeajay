@@ -4,7 +4,6 @@ title: "Tags"
 permalink: /tags/
 ---
 
-<h1>Tags</h1>
 <ul>
   {% for tag in site.tags %}
     <li>

@@ -46,4 +46,4 @@ minima:
   social_links:
     - { platform: github, user_url: "https://github.com/MisterSeajay" }
     - { platform: stackoverflow, user_url: "https://stackoverflow.com/users/5771128/misterseajay" }
-  logo: "/assets/images/logo.png"
+  logo: "/assets/images/logo.ico"
