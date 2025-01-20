@@ -1,7 +1,19 @@
 title: dev.joynt.co.uk
 description: >
   A showcase of personal projects using Python and PowerShell, AI applications
-  including ChatGPT GPTs.
+  including ChatGPT GPTs and various blog posts containing notes and reminders
+  about technical matters.
+
+url: "https://dev.joynt.co.uk"
+baseurl: ""
+author:
+  name: "Charlie Joynt"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-archives
+  - jekyll-sitemap
 
 # THEME
 # As of November 2023, GitHub Pages still uses Minima 2.5.1 (https://pages.github.com/versions/).
@@ -10,25 +22,22 @@ description: >
 #theme: minima
 remote_theme: jekyll/minima
 
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-archives
-
-header_pages:
-  - /blog/
-  - /categories/
-  - /tags/
-
 include:
   - _pages
+
+header_pages:
+  - _pages/blog.md
+  - _pages/categories.md
+  - _pages/tags.md
 
 jekyll-archives:
   enabled:
     - categories
-  layout: archive # Set a layout for category pages
+    - tags
+  layout: archive
   permalinks:
-    category: '/:name/' # Use the category name for the path
+    category: '/categories/:name/'
+    tag: '/tags/:name/'
 
 show_excerpts: true
 
@@ -36,4 +45,5 @@ minima:
   skin: dark
   social_links:
     - { platform: github, user_url: "https://github.com/MisterSeajay" }
-    - { platform: stackoverflow,  user_url: "https://stackoverflow.com/users/5771128/misterseajay" }
+    - { platform: stackoverflow, user_url: "https://stackoverflow.com/users/5771128/misterseajay" }
+  logo: "/assets/images/logo.png"
