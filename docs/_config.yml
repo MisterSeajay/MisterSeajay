@@ -3,10 +3,11 @@ description: >
   A showcase of personal projects using Python and PowerShell, AI applications
   including ChatGPT GPTs.
 
-# theme: minima
+# THEME
 # As of November 2023, GitHub Pages still uses Minima 2.5.1 (https://pages.github.com/versions/).
-# If you want to use the latest Minima version on GitHub Pages, use the following
-# setting and add a line comment on "theme: minima" above.
+# If you want to use the latest Minima version on GitHub Pages, use the
+# following "remote_theme" setting and comment out "theme: minima".
+#theme: minima
 remote_theme: jekyll/minima
 
 plugins:
