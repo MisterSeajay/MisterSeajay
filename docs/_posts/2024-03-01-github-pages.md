@@ -65,14 +65,45 @@ automatically; this didn't seem to happen so I have created one manually within
 the `/docs/` folder.
 
 This file defines the overall look and feel for the site, albeit with a number
-of options pre-defined by GitHub. There is a list of [supported themes](https://pages.github.com/themes/)
-which can be specified by adding `theme: jekyll-theme-NAME` in **_config.yml**:
+of options pre-defined by GitHub.
+
+#### Themes
+
+There is a list of [supported themes](https://pages.github.com/themes/) which
+can be specified by adding `theme: jekyll-theme-NAME` in **_config.yml**:
 
 ``` yaml
 title: dev.joynt.co.uk
 description: Home
 theme: minima
 ```
+
+However it seems that, for some of these themes at least, the version of the
+theme provided by GitHub is older than the main release of the theme. I wanted
+to try the latest **minima** theme, so I had to comment out `theme: minima` and
+specify a `remote-theme`:
+
+``` yaml
+#theme: minima
+remote_theme: jekyll/minima
+```
+
+#### Pages sub-folder
+
+As I created more pages, the root folder of the site started filling up. I
+created a **_pages** subfolder and moved various markdown pages into that. Sadly,
+when the site rebuilt they weren't present. The fix for this was to specify the
+folder in the **_config.yml** file:
+
+``` yaml
+include:
+  - _pages
+```
+
+**NOTE:**
+For the files in the **_pages** folder to appear in the built site directly
+under the root path, e.g. *https://dev.joynt.co.uk/blog/*, it was necessary to
+add `permalink: <name>` to the **Front Matter** (see below) on each page.
 
 ### Front Matter
 
