@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "DevOps: Configuring microk8s"
+title: "DevOps: Deploying Syncthing"
 categories:
   - DevOps
 tags:
