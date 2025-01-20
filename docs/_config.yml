@@ -16,8 +16,11 @@ plugins:
 
 header_pages:
   - blog.md
-  - downthetube.md
-  - spelling_test.md
+  - categories.md
+  - tags.md
+
+include:
+  - _pages
 
 show_excerpts: true
 

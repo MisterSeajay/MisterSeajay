@@ -1,6 +1,7 @@
 ---
 layout: page
 title: downthetube
+permalink: /downthetube/
 ---
 
 ## About

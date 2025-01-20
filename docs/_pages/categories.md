@@ -4,7 +4,6 @@ title: "Categories"
 permalink: /categories/
 ---
 
-<h1>Categories</h1>
 <ul>
   {% for category in site.categories %}
     <li>

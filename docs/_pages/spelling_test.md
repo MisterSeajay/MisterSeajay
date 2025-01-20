@@ -1,6 +1,7 @@
 ---
 layout: page
 title: spelling_test
+permalink: /spelling_test/
 ---
 
 ## About
