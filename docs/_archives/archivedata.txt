@@ -14,9 +14,15 @@
     {%- endfor -%}
 ],
 "years": [
-    {%- assign all_years = site.posts | map: "date" | map: "year" -%}
-    {%- assign unique_years = all_years | uniq | sort -%}
-    {%- for year in unique_years -%}
+    {%- assign all_years = "" | split: "" -%}
+    {%- for post in site.posts -%}
+      {%- assign year = post.date | date: "%Y" -%}
+      {%- unless all_years contains year -%}
+        {%- assign all_years = all_years | push: year -%}
+      {%- endunless -%}
+    {%- endfor -%}
+    {%- assign sorted_years = all_years | sort -%}
+    {%- for year in sorted_years -%}
     "{{ year }}"{% unless forloop.last %},{% endunless %}
     {%- endfor -%}
 ]
