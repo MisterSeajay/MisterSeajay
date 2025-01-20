@@ -13,6 +13,7 @@ remote_theme: jekyll/minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-archives
 
 header_pages:
   - /blog/
@@ -21,6 +22,13 @@ header_pages:
 
 include:
   - _pages
+
+jekyll-archives:
+  enabled:
+    - categories
+  layout: archive # Set a layout for category pages
+  permalinks:
+    category: '/:name/' # Use the category name for the path
 
 show_excerpts: true
 
