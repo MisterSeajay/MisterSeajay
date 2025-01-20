@@ -11,9 +11,10 @@ tags:
 
 While I have been happy using ChatGPT for generative AI tasks, especially as a
 co-pilot for coding and IT knowledge support, this all happens through the web
-UIs provided by the LLM provider (OpenAI, Anthropic, etc.).
+UIs provided by the LLM provider (OpenAI, Anthropic, etc.). Do I need to use
+these to get the benefits of generative AI?
 
-Some project that I have wanted to work on require access to APIs, which charge
+Some projects that I have wanted to work on require access to APIs, which charge
 for access. While the prices aren't high, especially for relatively low usage,
 it seemed unnecessary to pay anything when open-source models are available that
 can run on relatively modest hardware (NVidia RTX GPUs).
@@ -47,8 +48,18 @@ You need to choose models that will fit in the available VRAM (8GB in my case).
 There are options to offload some inference to the CPU and main RAM but I chose
 not to experiment with that.
 
+### API
+
+Despite the model that you choose, the API that is offered by LM Studio running
+as a server is OpenAI-compatible.
+
 ## Ollama
 
 It is worth mentioning that the other LLM server that I have most frequent come
 across is [Ollama](https://ollama.com/). I may experiment with this in the
 future but for now, LM Studio is working fine.
+
+## vLLM
+
+Another option is vLLM. Like Ollama this appears to be command-line only, and
+designed to be run as a server rather than a desktop app with a UI.

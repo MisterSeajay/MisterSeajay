@@ -135,6 +135,31 @@ short name for the model in LM Studio.
 Editing code in-place in the active file tab works as described (see link above)
 but the quality of the suggestions will obviously depend on the model used.
 
+### Model choice
+
+Not all models are suitable for all tasks. For example, when selecting
+**stable-code-instruct-3b** in the example above for code completion, the
+Continue extension shows the following warning:
+
+> Warning: stable-code-instruct-3b is not trained for tab-autocomplete, and will
+> result in low-quality suggestions. See the docs to learn more about why:
+>
+> [I want better completions, should I use GPT-4?](https://docs.continue.dev/features/tab-autocomplete#i-want-better-completions-should-i-use-gpt-4)
+
+#### Tab completion models
+
+The FAQs and other documentation on *docs.continue.dev* explain that models need
+to be trained for fill-in-the-middle usage to work well for auto-completion,
+while general purpose "chat" LLMs are not so optimised.
+
+The recommendation from Continue is to use **Qwen2.5-Coder 1.5B**.
+
+#### Chat & Edit models
+
+For normal chat and editing of code, more traditional models can be used. For
+example, the Llama 2 model might be useful. Choosing a model that is small
+enough to run on your hardware but yet sufficient to perform well is important.
+
 ## Alternative IDEs
 
 While looking for suitable tools, I came across a number of different IDEs that
