@@ -20,7 +20,7 @@ jobs:
         uses: kannansuresh/jekyll-blog-archive-workflow@master
         with:
           archive_url: "https://dev.joynt.co.uk/archives/archivedata"
-          archive_folder_path: "_archives"
+          archive_folder_path: "docs/_archives"
 
       - name: setup git config
         run: |
