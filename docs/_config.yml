@@ -23,21 +23,11 @@ remote_theme: jekyll/minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-  - jekyll-archives
   - jekyll-sitemap
 
 # _includes, _layouts, _posts & assets are included by default?
 include:
   - _pages
-
-jekyll-archives:
-  enabled:
-    - categories
-    - tags
-  layout: archive
-  permalinks:
-    category: '/categories/:name/'
-    tag: '/tags/:name/'
 
 ###############################################################################
 # Theme settings
@@ -48,6 +38,12 @@ header_pages:
   - _pages/tags.md
 
 show_excerpts: true
+
+# Archives
+collections:
+  archives:
+    output: true
+    permalink: /archives/:path/
 
 minima:
   skin: dark
