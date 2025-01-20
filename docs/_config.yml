@@ -16,7 +16,7 @@ plugins:
   - jekyll-sitemap
 
 # THEME
-# As of November 2023, GitHub Pages still uses Minima 2.5.1 (https://pages.github.com/versions/).
+# Jan 2025: GH Pages uses Minima 2.5.1 (https://pages.github.com/versions/).
 # If you want to use the latest Minima version on GitHub Pages, use the
 # following "remote_theme" setting and comment out "theme: minima".
 #theme: minima
