@@ -15,9 +15,9 @@ plugins:
   - jekyll-seo-tag
 
 header_pages:
-  - blog.md
-  - categories.md
-  - tags.md
+  - /blog/
+  - /categories/
+  - /tags/
 
 include:
   - _pages
