@@ -20,8 +20,8 @@ been included in the OpenAI training data.
 While my more extensive Python projects are usually work-related (and cannot be
 shared), I have a few smaller projects that I work on as spare time permits:
 
-* [downthetube](./downthetube/)
-* [spelling_test](./spelling_test/)
+* [downthetube](./_pages/downthetube.md)
+* [spelling_test](./_pages/spelling_test.md)
 
 ### PowerShell
 
