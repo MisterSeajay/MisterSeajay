@@ -273,10 +273,10 @@ original category or tag names. The following Liquid code was used to update the
 names of the categories and tags to match the output of the script:
 
 ``` text
-{% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %}
-{% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
-{% assign value_escaped = value_escaped | downcase %}
-{% assign value_escaped = value_escaped | replace_regex: '[^a-z0-9_-]', '-' %}
+\{% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %\}
+\{% assign value_escaped = value_escaped | replace: '#', 'sharp' %\}
+\{% assign value_escaped = value_escaped | downcase %\}
+\{% assign value_escaped = value_escaped | replace_regex: '[^a-z0-9_-]', '-' %\}
 ```
 
 #### Example index page for Categories
@@ -289,15 +289,15 @@ permalink: /categories/
 ---
 
 <ul>
-{% assign sorted_categories = site.categories | sort %}
-{% for category in sorted_categories %}
-{% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %}
-{% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
-{% assign value_escaped = value_escaped | downcase %}
-{% assign value_escaped = value_escaped | replace_regex: '[^a-z0-9_-]', '-' %}
+\{% assign sorted_categories = site.categories | sort %}
+\{% for category in sorted_categories %}
+\{% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %}
+\{% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
+\{% assign value_escaped = value_escaped | downcase %}
+\{% assign value_escaped = value_escaped | replace_regex: '[^a-z0-9_-]', '-' %}
     <li>
-        <a href="/category/{{ value_escaped }}">{{ category[0] }}</a> ({{ category[1].size }} posts)
+        <a href="/category/\{{ value_escaped }}">{{ category[0] }}</a> ({{ category[1].size }} posts)
     </li>
-{% endfor %}
+\{% endfor %}
 </ul>
 ```
