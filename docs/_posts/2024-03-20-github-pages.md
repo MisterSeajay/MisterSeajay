@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "GitHub: Full minima functionality enabled"
+title: "GitHub Pages: Full minima functionality enabled"
 category: GitHub Pages
 tags:
   - GitHub Pages

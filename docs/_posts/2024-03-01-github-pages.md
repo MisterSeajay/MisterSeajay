@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "GitHub: Getting started with GitHub Pages"
+title: "GitHub Pages: Getting started with GitHub Pages"
 category: GitHub Pages
 tags:
   - GitHub Pages
