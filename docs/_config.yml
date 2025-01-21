@@ -27,7 +27,6 @@ plugins:
 
 # _includes, _layouts, _posts & assets are included by default?
 include:
-  - _archives
   - _pages
 
 ###############################################################################
@@ -40,8 +39,8 @@ header_pages:
 
 show_excerpts: true
 
-# Archives
 collections:
+  # Publish _archives as a collection
   archives:
     output: true
     permalink: /archives/:path/
