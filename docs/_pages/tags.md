@@ -5,7 +5,8 @@ permalink: /tags/
 ---
 
 <ul>
-{% for tag in site.tags %}
+{% assign sorted_tags = site.tags | sort %}
+{% for tag in sorted_tags %}
 {% assign value_escaped = tag[0] | replace: ' ', '-' | replace: '.', '-' %}
 {% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
 {% assign value_escaped = value_escaped | downcase %}

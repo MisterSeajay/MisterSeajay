@@ -5,7 +5,8 @@ permalink: /categories/
 ---
 
 <ul>
-{% for category in site.categories %}
+{% assign sorted_categories = site.categories | sort %}
+{% for category in sorted_categories %}
 {% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %}
 {% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
 {% assign value_escaped = value_escaped | downcase %}
