@@ -160,6 +160,20 @@ on GitHub. As noted above, it performs the following steps:
 * Configure git (CLI)
 * Push the new pages back to your repo
 
+#### Trigger path
+
+The provided solution will run the workflow when changes are made within the
+**_posts** path, but this assumes that folder is in the root of the repo. In my
+case the Jekyll site was within a **docs** folder, so this needed to be fixed:
+
+``` yaml
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "docs/_posts/**"
+```
+
 #### Python script
 
 I made the required ones to specify the location of the **archivedata** file and
