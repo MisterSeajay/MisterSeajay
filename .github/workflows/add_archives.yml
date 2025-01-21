@@ -5,7 +5,7 @@ permissions:
   contents: write
 
 on:
-  workflow_despatch: # manual run
+  workflow_dispatch: # manual run
   workflow_run: # automatied run after default GitHub Pages action
     workflows:
       - pages-build-deployment
