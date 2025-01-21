@@ -273,17 +273,20 @@ original category or tag names. The following Liquid code was used to update the
 names of the categories and tags to match the output of the script:
 
 {% raw %}
+
 ``` text
 {% assign value_escaped = category[0] | replace: ' ', '-' | replace: '.', '-' %}
 {% assign value_escaped = value_escaped | replace: '#', 'sharp' %}
 {% assign value_escaped = value_escaped | downcase %}
 {% assign value_escaped = value_escaped | replace_regex: '[^a-z0-9_-]', '-' %}
 ```
+
 {% endraw %}
 
 #### Example index page for Categories
 
 {% raw %}
+
 ``` text
 ---
 layout: page
@@ -304,4 +307,5 @@ permalink: /categories/
 {% endfor %}
 </ul>
 ```
+
 {% endraw %}
