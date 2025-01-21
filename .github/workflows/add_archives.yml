@@ -5,7 +5,10 @@ permissions:
   contents: write
 
 on:
-  workflow_dispatch:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types:
+      - completed
   push:
     paths:
       - "docs/_posts/**"
