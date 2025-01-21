@@ -11,3 +11,6 @@ microk8s
 Snapcraft
 kubectl
 snapd
+archivedata
+dockerfile
+dist
