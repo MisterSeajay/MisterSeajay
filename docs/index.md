@@ -7,6 +7,10 @@ Welcome to a showcase of some of my development work, listed below. You can also
 find some of these projects as pinned repos at
 [www.github.com/MisterSeajay](https://www.github.com/MisterSeajay).
 
+## Generative AI
+
+* [Generative AI posts](./_archives/categories/generative-ai.md)
+
 ### OpenAI GPTs
 
 GPTs are specialized instances of ChatGPT, customized to complete tasks in a
@@ -14,6 +18,11 @@ specific manner, or to utilize bespoke information sources that may not have
 been included in the OpenAI training data.
 
 * [GPT development](https://gpt.joynt.co.uk)
+* [ChatGPT posts](./_archives/tags/chatgpt.md)
+
+## Development
+
+* [DevOps posts](./_archives/categories/devops.md)
 
 ### Python apps
 

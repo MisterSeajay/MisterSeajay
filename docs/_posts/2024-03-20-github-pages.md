@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GitHub Pages: Full minima functionality enabled"
-category: GitHub Pages
+category: DevOps
 tags:
   - GitHub Pages
   - Jekyll
