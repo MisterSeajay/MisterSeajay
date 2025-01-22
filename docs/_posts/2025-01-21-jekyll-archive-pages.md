@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "GitHub Pages: Jekyll Archive Pages"
-category: GitHub Pages
+category: DevOps
 tags:
-  - GitHub Automation
+  - CI/CD
+  - GitHub Actions
   - GitHub Pages
   - Jekyll
 ---

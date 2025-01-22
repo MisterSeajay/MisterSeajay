@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "LMStudio: Running LLMs on my local network"
-categories:
-  - Generative AI
+category: Generative AI
 tags:
   - Generative AI
   - LLMs

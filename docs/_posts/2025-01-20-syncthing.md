@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "DevOps: Deploying Syncthing"
-categories:
-  - DevOps
+category: DevOps
 tags:
   - containers
   - DevOps

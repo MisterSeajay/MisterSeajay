@@ -1,8 +1,7 @@
 ---
 layout: post
-title: "DevOps: Configuring microk8s"
-categories:
-  - DevOps
+title: "DevOps: Configuring Microk8s"
+category: DevOps
 tags:
   - containers
   - DevOps

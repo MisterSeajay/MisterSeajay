@@ -1,13 +1,11 @@
 ---
 layout: post
 title: "VSCode: Using LMStudio for code completion"
-categories:
-  - VSCode
-  - Generative AI
+category: Generative AI
 tags:
-  - AI
+  - Generative AI
   - LMStudio
-  - LLM
+  - LLMs
   - VSCode
 ---
 
